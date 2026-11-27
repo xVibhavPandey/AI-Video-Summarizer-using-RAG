@@ -1,0 +1,29 @@
+# ---- UI ----
+streamlit>=1.35.0
+
+# ---- Audio download / processing ----
+yt-dlp>=2024.8.6
+pydub>=0.25.1
+
+# ---- Speech-to-text (local Whisper; also handles Hindi -> English via task="translate") ----
+openai-whisper
+torch>=2.1.0
+
+# ---- LangChain (LCEL) + Mistral API ----
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-mistralai>=0.2.0
+
+# ---- RAG: vector store + embeddings ----
+chromadb>=0.5.0
+langchain-chroma>=0.1.4
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+
+# ---- Export (PDF / TXT) ----
+fpdf2>=2.7.9
+
+# ---- Utilities ----
+python-dotenv>=1.0.0

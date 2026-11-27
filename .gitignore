@@ -1,0 +1,30 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environments
+myvenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Downloaded media
+downloads/
+*.mp3
+*.wav
+*.mp4
+*.m4a
+
+# Vector database (generated locally)
+vector_db/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
